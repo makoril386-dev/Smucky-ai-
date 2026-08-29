@@ -1,1 +1,9 @@
-
+{
+  "name": "smucky-dee-tech-ai",
+  "version": "1.0.0",
+  "description": "SMUCKY DEE TECH AI Gemini backend",
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^1.0.0"
+  }
+}
